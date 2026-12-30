@@ -1,0 +1,12 @@
+name: actions-probe
+on:
+  push:
+    branches: [main]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "probe ok"
+          echo "event=${GITHUB_EVENT_NAME} sha=${GITHUB_SHA}"
+          uname -srm
